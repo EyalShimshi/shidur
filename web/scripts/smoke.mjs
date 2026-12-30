@@ -36,10 +36,20 @@ async function open(page, url) {
 
 async function tryStation(page, id) {
   await open(page, `${base}#/station/${id}`);
-  const ready = await page.waitFor(`!!document.querySelector('.player-sheet[data-open="true"] .play-btn')`, { timeout: 10000 });
+  // Wait for the sheet to finish sliding up: a tap during the slide lands below the button.
+  const ready = await page.waitFor(
+    `(() => {
+      const sheet = document.querySelector('.player-sheet[data-open="true"]');
+      return !!sheet?.querySelector('.play-btn') && getComputedStyle(sheet).transform === 'none';
+    })()`,
+    { timeout: 10000 },
+  );
   if (!ready) return { id, ok: false, note: "the player didn't open" };
   const started = Date.now();
-  await page.click('.player-sheet .play-btn');
+  for (let tap = 0; tap < 2; tap++) {
+    await page.click('.player-sheet .play-btn');
+    if (await page.waitFor(`document.documentElement.dataset.playback !== 'paused'`, { timeout: 3000 })) break;
+  }
   const playing = await page.waitFor(
     `(() => {
       const audio = document.getElementById('shidur-audio');

@@ -19,7 +19,7 @@
 ## Features
 
 **Listen**
-- 27 Israeli stations: Kan, Galei Tzahal and Galgalatz, regional, religious and Arabic-language stations. Each has backup stream addresses that the app switches to by itself.
+- Over 140 Israeli stations: Kan (also the sound of Kan 11 and Kan Educational), Galei Tzahal and Galgalatz with its online channels, every regional station, local and campus stations, and online stations in Hebrew, Arabic, Russian and more. Stations with backup stream addresses switch to them by themselves.
 - **Fast starts:** likely stations are pre-connected when the app opens, and a station starts connecting the moment your finger touches it. **Instant start** keeps your last station ready to play at once (Data saver turns it off). In **Expert mode**, Settings shows how long each start took.
 - **No ads at the start:** some stations play an ad or jingle to everyone who tunes in. Shidur downloads it in a moment, skips it, and starts at the live broadcast.
 - Song titles when the station sends them, including Hebrew titles in older encodings.
@@ -69,7 +69,7 @@ No accounts, ads, analytics or trackers. Your favorites, history and settings st
 The app connects only to:
 - the stations' own streaming servers, to play them and, when the app opens, to get your likely stations ready;
 - GitHub, to check for updates to the station list;
-- the public addresses of station logos (mostly Wikimedia), once per logo. Turning logos off in Settings stops this;
+- the public addresses of station logos (on Wikimedia and the stations' own websites), once per logo. Turning logos off in Settings stops this;
 - Google Play services, only if you use Google Cast.
 
 If the app crashes, the details are saved on your phone. On the next launch you can copy them or open a pre-filled report on GitHub. Nothing is sent automatically. The full [privacy policy](PRIVACY.md) has the details.
@@ -141,7 +141,7 @@ Bug reports, station fixes and pull requests are welcome.
 - [Material Icons](https://github.com/google/material-design-icons) by Google (Apache License 2.0). The icons Shidur uses are included in [`AppIcons.kt`](app/src/main/java/io/github/eyalshimshi/shidur/ui/components/AppIcons.kt).
 - Built on [AndroidX](https://github.com/androidx/androidx), [Media3](https://github.com/androidx/media) and [Reorderable](https://github.com/Calvin-LL/Reorderable) (all Apache License 2.0).
 - The web version uses [Preact](https://preactjs.com) (MIT License), and [htm](https://github.com/developit/htm) and [hls.js](https://github.com/video-dev/hls.js) (both Apache License 2.0).
-- Station logos are trademarks of their owners, shown only to identify the stations. They aren't included in the app; it downloads them from public sources, mostly [Wikimedia Commons](https://commons.wikimedia.org/) and Hebrew Wikipedia. If you own a logo and want it removed, please open an issue.
+- Station logos are trademarks of their owners, shown only to identify the stations. They aren't included in the app; it downloads them from public sources: [Wikimedia Commons](https://commons.wikimedia.org/), Hebrew Wikipedia and the stations' own websites. If you own a logo and want it removed, please open an issue.
 
 ## License
 

@@ -142,6 +142,15 @@ Polish inspired by [Echo](https://github.com/brahmkshatriya/echo), plus work on 
 | Testing ([05 §1](SPEC-05-quality-release.md#1-test-strategy)) | `node --test` unit tests, and a smoke test that drives a headless Chrome over the DevTools protocol with no packages (Node's built-in WebSocket). Before each publish it plays one station per kind of stream and takes screenshots | No tools on the maintainer's computer; the same script runs there and in CI |
 | Catalog | Eco99's `https` address redirects to plain `http`. On the live site Chrome upgrades that redirect back to `https`, but not every browser does, and the local test can't. Its direct `https` address became the second stream (`catalogVersion` 2026111801) | Found by the smoke test; also spares the Android app a cleartext hop |
 
+## Implementation notes — station list expansion (2026-12-30)
+
+| Spec says | The list does | Why / next step |
+|---|---|---|
+| About 45–50 stations at 1.0 ([04 §11](SPEC-04-catalog.md#11-seed-list-for-10)) | **142 stations** (from 27). Added from RLive's station pages and Hebrew Wikipedia's "ישראל: תחנות רדיו" category: the remaining regional stations (Radios Nostalgie 96.3, 99.5 Ham Esh, HaTahana 101.5, Radio 1 94.7, Radio Darom 101.5, MUZIKA 106.4, Pervoe Radio, Radio A-Nas, Kol Play), Kan 11's and Kan Educational's sound, Channel 14, Sport 5 Radio, Galgalatz's five online channels, local and campus stations (most on the 106FM educational frequencies) and about 70 online stations | The maintainer found stations missing (106.4 FM) and asked for everything RLive and Wikipedia list |
+| Collections ([02 §4](SPEC-02-design.md#4-navigation--adaptive-layout)) | Three new collections: *Mizrahi & Greek*, *Local & Community* and *More Languages* (Russian, English, Persian, Georgian, Bukharian; Kan REKA joined it). Radio Darom 101.5 became its own station | Shelves stay a browsable size |
+| Data sources ([04 §2](SPEC-04-catalog.md#2-source-evaluation)) | Each station's own public stream, cleaned of distributor and ad-tracking parameters (`dist=rlive`, `provider=rlive`, AdsWizz `aw*`). Every address was played in a headless Chrome, from Israel and from GitHub's servers (the web workflow's *Try every station*), before it was added; colors were taken from the logos | Link only ([D-19](#decision-log)); another app's relays and tags aren't ours to use |
+| — | Left out: stations broadcasting abroad, TV channels whose stream carries video (Knesset Channel, i24NEWS, Hidabroot), Kol HaNegev 106.4 and Kol Acher (their only streams are video, 1–4.5 Mbps), Eshel HaNasi (plain http only, which the web can't play), Musayof, Tiamo and Radio Setareh (their streams didn't play), Radio Indie (plays only inside Israel, where the weekly check can't watch it), stations of a cannabis price-list site, and closed stations | Data use, the web's https rule, a check that works, and Play policy. Kol HaNegev and Kol Acher can join once they publish an audio stream |
+
 ## Glossary
 
 | Term | Meaning |

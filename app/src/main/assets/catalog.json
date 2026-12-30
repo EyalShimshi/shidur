@@ -1,14 +1,17 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 2026111801,
+  "catalogVersion": 2026123001,
   "collections": [
     { "id": "kan", "nameHe": "כאן", "nameEn": "Kan", "order": 10 },
     { "id": "idf", "nameHe": "גלי צה״ל", "nameEn": "Galei Tzahal", "order": 20 },
     { "id": "news", "nameHe": "חדשות ושיחה", "nameEn": "News & Talk", "order": 30 },
     { "id": "music", "nameHe": "מוזיקה", "nameEn": "Music", "order": 40 },
+    { "id": "mizrahi", "nameHe": "מזרחית ויוונית", "nameEn": "Mizrahi & Greek", "order": 45 },
     { "id": "regional", "nameHe": "אזורי", "nameEn": "Regional", "order": 50 },
+    { "id": "local", "nameHe": "מקומי וקהילתי", "nameEn": "Local & Community", "order": 55 },
     { "id": "religious", "nameHe": "דת ומורשת", "nameEn": "Religious & Heritage", "order": 60 },
-    { "id": "arabic", "nameHe": "ערבית", "nameEn": "Arabic", "order": 70 }
+    { "id": "arabic", "nameHe": "ערבית", "nameEn": "Arabic", "order": 70 },
+    { "id": "languages", "nameHe": "שפות נוספות", "nameEn": "More Languages", "order": 75 }
   ],
   "stations": [
     {
@@ -159,7 +162,7 @@
     },
     {
       "id": "kan-reka", "nameHe": "כאן רק״ע", "nameEn": "Kan Reka", "shortName": "רק״ע", "color": "#3949AB",
-      "network": "kan", "collections": ["kan"], "rank": 130,
+      "network": "kan", "collections": ["kan", "languages"], "rank": 130,
       "fm": [94.4, 88.5, 93.7, 101.3, 88.2],
       "aliases": ["רקע", "רק״ע", "reka", "russian", "amharic"],
       "website": "https://www.kan.org.il/",
@@ -196,8 +199,8 @@
     {
       "id": "radio-darom", "nameHe": "רדיו דרום", "nameEn": "Radio Darom", "shortName": "97", "color": "#FFB300",
       "network": "regional", "collections": ["regional"], "rank": 160,
-      "fm": [97.0, 101.5, 95.8], "primaryFm": 97.0,
-      "aliases": ["דרום", "darom", "south", "101.5"],
+      "fm": [97.0, 95.8], "primaryFm": 97.0,
+      "aliases": ["דרום", "darom", "south", "באר שבע", "beersheba"],
       "website": "https://radiodarom.co.il/",
       "logo": "https://upload.wikimedia.org/wikipedia/he/c/ca/%D7%9C%D7%95%D7%92%D7%95_%D7%A8%D7%93%D7%99%D7%95_%D7%93%D7%A8%D7%95%D7%9D.png",
       "streams": [
@@ -212,7 +215,8 @@
       "aliases": ["ירושלים", "jerusalem", "101"],
       "website": "https://www.jerusalemnet.co.il/",
       "streams": [
-        { "url": "https://radio.streamgates.net/stream/101fm", "format": "aac", "bitrate": 64 }
+        { "url": "https://radio.streamgates.net/stream/101fm", "format": "aac", "bitrate": 64 },
+        { "url": "https://cdn.cybercdn.live/JerusalemRadio/Live/icecast.audio", "format": "aac", "bitrate": 64 }
       ]
     },
     {
@@ -223,7 +227,8 @@
       "website": "https://1045fm.maariv.co.il/",
       "logo": "https://upload.wikimedia.org/wikipedia/he/thumb/a/a7/104.5FM.svg/960px-104.5FM.svg.png",
       "streams": [
-        { "url": "https://radio.streamgates.net/stream/1045fm", "format": "mp3" }
+        { "url": "https://radio.streamgates.net/stream/1045fm", "format": "mp3" },
+        { "url": "https://cdn.cybercdn.live/Tzafon_NonStop/Live_Audio/icecast.audio", "format": "aac", "bitrate": 64 }
       ]
     },
     {
@@ -258,7 +263,8 @@
       "website": "https://90fm.co.il/",
       "logo": "https://90fm.s3.eu-central-1.amazonaws.com/2025/05/%D7%9C%D7%95%D7%92%D7%95-%D7%97%D7%93%D7%A9-100-fm.webp",
       "streams": [
-        { "url": "https://radio.streamgates.net/stream/90fm", "format": "mp3" }
+        { "url": "https://radio.streamgates.net/stream/90fm", "format": "mp3" },
+        { "url": "https://cdn.cybercdn.live/Emtza_Haderech/Live_Audio/icecast.audio", "format": "aac", "bitrate": 64 }
       ]
     },
     {
@@ -270,6 +276,7 @@
       "logo": "https://upload.wikimedia.org/wikipedia/he/thumb/3/30/102fmeilat2024.webp/960px-102fmeilat2024.webp",
       "streams": [
         { "url": "https://cdn.cybercdn.live/Eilat_Radio/Live/icecast.audio", "format": "mp3" },
+        { "url": "https://eilat.livecdn.biz/eilat102", "format": "mp3", "bitrate": 128 },
         { "url": "http://cdn.cybercdn.live/Eilat_Radio/Live/icecast.audio", "format": "mp3" }
       ]
     },
@@ -316,6 +323,7 @@
       "logo": "https://kcm.fm/static/images/fblogo.png",
       "streams": [
         { "url": "https://media2.93fm.co.il/livemusic", "format": "mp3" },
+        { "url": "https://live.kcm.fm/livemusic", "format": "aac", "bitrate": 128 },
         { "url": "http://media2.93fm.co.il/livemusic", "format": "mp3" }
       ]
     },
@@ -329,6 +337,1122 @@
       "streams": [
         { "url": "https://cdna.streamgates.net/Ashams/Live/icecast.audio", "format": "aac", "bitrate": 64 },
         { "url": "http://cdna.streamgates.net/Ashams/Live/icecast.audio", "format": "aac", "bitrate": 64 }
+      ]
+    },
+    {
+      "id": "radios-nostalgie", "nameHe": "רדיוס נוסטלגי 96.3FM", "nameEn": "Radios Nostalgie 96.3FM", "shortName": "96.3", "color": "#274968",
+      "network": "regional", "collections": ["regional", "music"], "rank": 280,
+      "fm": [96.3], "primaryFm": 96.3,
+      "aliases": ["נוסטלגי", "נוסטלגיה", "nostalgie", "nostalgia", "96.3"],
+      "website": "https://www.963fm.co.il/",
+      "streams": [
+        { "url": "https://cdna.streamgates.net/radios-audio/Nostalgia_963fm/icecast.audio", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "995fm", "nameHe": "רדיו 99.5 חם אש", "nameEn": "Radio 99.5 Ham Esh", "shortName": "99.5", "color": "#37474F",
+      "network": "regional", "collections": ["regional", "mizrahi"], "rank": 285,
+      "fm": [99.5], "primaryFm": 99.5,
+      "aliases": ["חם אש", "חמש", "ham esh", "hamesh", "99.5"],
+      "website": "https://www.995.co.il/",
+      "logo": "https://www.995.co.il/wp-content/uploads/2026/11/cropped-%D7%9C%D7%95%D7%92%D7%95-%D7%90%D7%99%D7%99%D7%A7%D7%95%D7%9F-512512-180x180.png",
+      "streams": [
+        { "url": "https://995.livecdn.biz/995fm", "format": "aac", "bitrate": 64 }
+      ]
+    },
+    {
+      "id": "hatahana", "nameHe": "התחנה 101.5FM", "nameEn": "HaTahana 101.5FM", "shortName": "101.5", "color": "#36CC96",
+      "network": "regional", "collections": ["regional", "mizrahi"], "rank": 290,
+      "fm": [101.5], "primaryFm": 101.5,
+      "aliases": ["התחנה", "hatahana", "the station", "101.5"],
+      "website": "https://www.hatahana.co.il/",
+      "logo": "https://hatahana.co.il/wp-content/uploads/2026/06/og.webp",
+      "streams": [
+        { "url": "https://cdn.cybercdn.live/Hatahana_1015/Live_Audio/icecast.audio", "format": "aac", "bitrate": 64 }
+      ]
+    },
+    {
+      "id": "radio-1-947", "nameHe": "רדיו 1 94.7FM", "nameEn": "Radio 1 94.7FM", "shortName": "94.7", "color": "#6C2BEE",
+      "network": "regional", "collections": ["regional", "music"], "rank": 295,
+      "fm": [94.7], "primaryFm": 94.7,
+      "aliases": ["רדיו 1", "רדיו אחד", "radio 1", "radio one", "שרון", "94.7"],
+      "streams": [
+        { "url": "https://radio.streamgates.net/stream/radio1", "format": "aac", "bitrate": 64 }
+      ]
+    },
+    {
+      "id": "radio-darom-1015", "nameHe": "רדיו דרום 101.5", "nameEn": "Radio Darom 101.5", "shortName": "101.5", "color": "#E94723",
+      "network": "regional", "collections": ["regional"], "rank": 300,
+      "fm": [101.5], "primaryFm": 101.5,
+      "aliases": ["דרום", "אשקלון", "darom", "ashkelon", "101.5"],
+      "website": "https://1015.radiodarom.co.il/",
+      "logo": "https://1015.radiodarom.co.il/static/images/webclip.png",
+      "streams": [
+        { "url": "https://cdn.cybercdn.live/Darom_1015FM/Live/icecast.audio", "format": "aac", "bitrate": 64 }
+      ]
+    },
+    {
+      "id": "muzika-1064", "nameHe": "מוזיקה 106.4FM", "nameEn": "MUZIKA 106.4FM", "shortName": "106.4", "color": "#D73311",
+      "network": "regional", "collections": ["regional", "languages", "music"], "rank": 305,
+      "fm": [106.4], "primaryFm": 106.4,
+      "aliases": ["muzika", "музыка", "лучшее радио", "luchshee radio", "the best", "רוסית", "russian", "106.4"],
+      "website": "https://radio1064.co.il/",
+      "logo": "https://radio1064.co.il/images/favicon/apple-touch-icon.png",
+      "streams": [
+        { "url": "https://cdna.streamgates.net/TheBest/live/icecast.audio", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "pervoe-radio", "nameHe": "רדיו פרוויה", "nameEn": "Pervoe Radio", "shortName": "89.1", "color": "#63247F",
+      "network": "regional", "collections": ["regional", "languages"], "rank": 310,
+      "fm": [89.1], "primaryFm": 89.1,
+      "aliases": ["פרוויה", "первое радио", "pervoe", "pervoye", "רוסית", "russian", "89.1"],
+      "website": "https://www.891fm.co.il/",
+      "logo": "https://dyjvnjd6yl5jx.cloudfront.net/wp-content/uploads/2020/06/cropped-logo_89_1-copy-180x180.png",
+      "streams": [
+        { "url": "https://cdn.cybercdn.live/Pervoia/Audio/icecast.audio", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "radio-nas", "nameHe": "רדיו א-נאס", "nameEn": "Radio A-Nas", "shortName": "الناس", "color": "#546E7A",
+      "network": "regional", "collections": ["arabic", "regional"], "rank": 315,
+      "fm": [103.3, 107.8],
+      "aliases": ["נאס", "א-נאס", "الناس", "راديو الناس", "ennas", "an-nas", "nas"],
+      "website": "https://www.nasapp.net/",
+      "logo": "https://www.nasapp.net/images/radionas_default.png",
+      "streams": [
+        { "url": "https://cdna.streamgates.net/RadioNas/Live-Audio/icecast.audio", "format": "aac", "bitrate": 64 }
+      ]
+    },
+    {
+      "id": "kol-play", "nameHe": "קול פליי", "nameEn": "Kol Play", "shortName": "107.6", "color": "#3CDBB5",
+      "network": "regional", "collections": ["religious", "regional", "music"], "rank": 320,
+      "fm": [107.6], "primaryFm": 107.6,
+      "aliases": ["קול פליי", "פליי", "kol play", "kolplay", "107.6"],
+      "website": "https://kol-play.co.il/",
+      "logo": "https://upload.wikimedia.org/wikipedia/he/2/2b/%D7%9C%D7%95%D7%92%D7%95_%D7%A7%D7%95%D7%9C_%D7%A4%D7%9C%D7%99%D7%99.png",
+      "streams": [
+        { "url": "https://cdn.cybercdn.live/Kol_Barama/Music/icecast.audio", "format": "aac", "bitrate": 64 }
+      ]
+    },
+    {
+      "id": "kan-11", "nameHe": "כאן 11", "nameEn": "Kan 11", "shortName": "11", "color": "#37474F",
+      "network": "kan", "collections": ["kan", "news"], "rank": 325,
+      "aliases": ["כאן 11", "ערוץ 11", "kan 11", "kan11"],
+      "website": "https://www.kan.org.il/",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Kan11Logo.svg/960px-Kan11Logo.svg.png",
+      "streams": [
+        { "url": "https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8?bitrate=128000&audioId=1&renditions", "format": "hls", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "kan-hinuchit", "nameHe": "כאן חינוכית", "nameEn": "Kan Educational", "shortName": "חינוכית", "color": "#0B2784",
+      "network": "kan", "collections": ["kan"], "rank": 330,
+      "aliases": ["כאן חינוכית", "חינוכית", "ילדים", "kan kids", "kan educational", "hinuchit"],
+      "website": "https://www.kankids.org.il/",
+      "logo": "https://www.kankids.org.il/favicon-kids/apple-touch-icon.png",
+      "streams": [
+        { "url": "https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan_edu/live.livx/playlist.m3u8?bitrate=128000&audioId=1&renditions", "format": "hls", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "channel-14", "nameHe": "ערוץ 14", "nameEn": "Channel 14", "shortName": "14", "color": "#262669",
+      "network": "tv", "collections": ["news"], "rank": 335,
+      "aliases": ["ערוץ 14", "עכשיו 14", "now 14", "channel 14", "c14"],
+      "website": "https://www.c14.co.il/",
+      "logo": "https://upload.wikimedia.org/wikipedia/he/thumb/8/8b/%D7%A2%D7%9B%D7%A9%D7%99%D7%95_14.svg/960px-%D7%A2%D7%9B%D7%A9%D7%99%D7%95_14.svg.png",
+      "streams": [
+        { "url": "https://r.il.cdn-redge.media/livehls/oil/ch14/live/ch14/live.livx/playlist.m3u8?bitrate=128000&audioId=1&renditions", "format": "hls", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "sport5-radio", "nameHe": "רדיו ספורט 5", "nameEn": "Sport 5 Radio", "shortName": "ספורט", "color": "#6F2035",
+      "network": "digital", "collections": ["news"], "rank": 340,
+      "aliases": ["ספורט 5", "ספורט", "5 רדיו", "sport 5", "sport5", "sports"],
+      "website": "https://radio.sport5.co.il/",
+      "logo": "https://radio.sport5.co.il/images/shareImg.png",
+      "streams": [
+        { "url": "https://rgelive.akamaized.net/hls/live/2043150/radio5/playlistMain_Aud_.m3u8", "format": "hls" }
+      ]
+    },
+    {
+      "id": "glglz-med", "nameHe": "גלגלצ ים תיכוני", "nameEn": "Galgalatz Mediterranean", "shortName": "גלגלצ", "color": "#552768",
+      "network": "idf", "collections": ["idf", "mizrahi", "music"], "rank": 345,
+      "aliases": ["ים תיכוני", "גלגלצ ים תיכוני", "glglz med", "galgalatz mediterranean"],
+      "website": "https://glz.co.il/",
+      "logo": "https://upload.wikimedia.org/wikipedia/he/thumb/4/40/Galgalz.svg/960px-Galgalz.svg.png",
+      "streams": [
+        { "url": "https://glzwizzlv.bynetcdn.com/glglz_med_mp3", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "glglz-decades", "nameHe": "גלגלצ עשורים", "nameEn": "Galgalatz Decades", "shortName": "גלגלצ", "color": "#552768",
+      "network": "idf", "collections": ["idf", "music"], "rank": 350,
+      "aliases": ["עשורים", "גלגלצ עשורים", "glglz decades", "galgalatz decades"],
+      "website": "https://glz.co.il/",
+      "logo": "https://upload.wikimedia.org/wikipedia/he/thumb/4/40/Galgalz.svg/960px-Galgalz.svg.png",
+      "streams": [
+        { "url": "https://glzwizzlv.bynetcdn.com/glglz_alt_mp3", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "glglz-rock", "nameHe": "גלגלצ רוק קלאסי", "nameEn": "Galgalatz Classic Rock", "shortName": "גלגלצ", "color": "#552768",
+      "network": "idf", "collections": ["idf", "music"], "rank": 355,
+      "aliases": ["רוק קלאסי", "גלגלצ רוק", "glglz rock", "classic rock"],
+      "website": "https://glz.co.il/",
+      "logo": "https://upload.wikimedia.org/wikipedia/he/thumb/4/40/Galgalz.svg/960px-Galgalz.svg.png",
+      "streams": [
+        { "url": "https://glzwizzlv.bynetcdn.com/glglz_rock_mp3", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "glglz-popup", "nameHe": "גלגלצ פופ־אפ", "nameEn": "Galgalatz Pop-Up", "shortName": "גלגלצ", "color": "#552768",
+      "network": "idf", "collections": ["idf", "music"], "rank": 360,
+      "aliases": ["פופ אפ", "פופ-אפ", "גלגלצ פופ", "glglz pop", "pop up", "hits"],
+      "website": "https://glz.co.il/",
+      "logo": "https://upload.wikimedia.org/wikipedia/he/thumb/4/40/Galgalz.svg/960px-Galgalz.svg.png",
+      "streams": [
+        { "url": "https://glzwizzlv.bynetcdn.com/glglz_hits_mp3", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "glglz-weekend", "nameHe": "גלגלצ סופ״ש רגוע", "nameEn": "Galgalatz Easy Weekend", "shortName": "גלגלצ", "color": "#552768",
+      "network": "idf", "collections": ["idf", "music"], "rank": 365,
+      "aliases": ["סופשבוע רגוע", "סופ״ש רגוע", "רגוע", "easy weekend", "chill"],
+      "website": "https://glz.co.il/",
+      "logo": "https://upload.wikimedia.org/wikipedia/he/thumb/4/40/Galgalz.svg/960px-Galgalz.svg.png",
+      "streams": [
+        { "url": "https://glzwizzlv.bynetcdn.com/glglz_sofshavua_mp3", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "hakatze", "nameHe": "הקצה", "nameEn": "HaKatze", "shortName": "הקצה", "color": "#BF3DDC",
+      "network": "digital", "collections": ["music"], "rank": 370,
+      "aliases": ["הקצה", "רדיו הקצה", "kzradio", "hakatze", "the edge"],
+      "website": "https://www.kzradio.net/",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b3/KZ_logo.jpg",
+      "streams": [
+        { "url": "https://kzradio.mediacast.co.il/kzradio_live/kzradio/icecast.audio", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "teder", "nameHe": "רדיו תדר", "nameEn": "Radio Teder", "shortName": "תדר", "color": "#4B47B9",
+      "network": "digital", "collections": ["music"], "rank": 375,
+      "aliases": ["תדר", "teder", "teder fm"],
+      "website": "https://www.teder.fm/",
+      "streams": [
+        { "url": "https://radio.streamgates.net/stream/teder", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "arutz-7", "nameHe": "ערוץ 7", "nameEn": "Arutz 7", "shortName": "7", "color": "#0E69AC",
+      "network": "digital", "collections": ["news", "religious"], "rank": 380,
+      "aliases": ["ערוץ שבע", "ערוץ 7", "arutz sheva", "arutz 7", "israel national news"],
+      "website": "https://www.inn.co.il/",
+      "logo": "https://www.inn.co.il/apple-touch-icon.png",
+      "streams": [
+        { "url": "https://radiolive.a7.org/a7live", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "arutz-2000", "nameHe": "ערוץ 2000", "nameEn": "Arutz 2000", "shortName": "2000", "color": "#27448F",
+      "network": "digital", "collections": ["religious", "news"], "rank": 385,
+      "aliases": ["ערוץ 2000", "2000", "arutz 2000"],
+      "website": "https://www.tv2000.co.il/",
+      "logo": "https://www.tv2000.co.il/themes/MGZ/assets/favicon/apple-touch-icon.png?v=4",
+      "streams": [
+        { "url": "https://cdn.cybercdn.live/Radio2000/MP3/icecast.audio", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "toker-fm", "nameHe": "רדיו טוקר", "nameEn": "Toker FM", "shortName": "טוקר", "color": "#E4171F",
+      "network": "digital", "collections": ["news", "religious"], "rank": 390,
+      "aliases": ["טוקר", "מנחם טוקר", "toker"],
+      "website": "https://toker.fm/",
+      "logo": "https://toker.fm/apple-touch-icon.png",
+      "streams": [
+        { "url": "https://broadcast.adpronet.com/radio/6060/radio.mp3", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "israel-news-talk", "nameHe": "חדשות ישראל באנגלית", "nameEn": "Israel News Talk Radio", "shortName": "INTR", "color": "#123BD3",
+      "network": "digital", "collections": ["news", "languages"], "rank": 395,
+      "aliases": ["אנגלית", "english", "israel news talk"],
+      "website": "https://israelnewstalkradio.com/",
+      "logo": "https://israelnewstalkradio.com/wp-content/uploads/2024/02/cropped-Logo-middle-center-180x180.jpg",
+      "streams": [
+        { "url": "https://dallas.audio-stream.com/proxy/israelne?mp=/live_live", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "mahut-hahaim", "nameHe": "מהות החיים", "nameEn": "Mahut HaHaim", "shortName": "מהות", "color": "#3DC4DB",
+      "network": "digital", "collections": ["news"], "rank": 400,
+      "aliases": ["מהות החיים", "mahut hahaim", "eol"],
+      "website": "https://radio.eol.co.il/",
+      "logo": "https://radio.eol.co.il/wp-content/uploads/2024/02/26105223/favicon-96x96-1.png",
+      "streams": [
+        { "url": "https://eol-live.cdnwiz.com/eol/eolsite/icecast.audio", "format": "mp3" }
+      ]
+    },
+    {
+      "id": "hagal-haharedi", "nameHe": "הגל החרדי", "nameEn": "HaGal HaHaredi", "shortName": "הגל", "color": "#21486E",
+      "network": "digital", "collections": ["religious", "news"], "rank": 405,
+      "aliases": ["הגל החרדי", "חרדי", "hagal haharedi"],
+      "website": "https://hgalhchredi.co.il/",
+      "logo": "https://hgalhchredi.co.il/media/icon-512.png?v=60",
+      "streams": [
+        { "url": "https://hgalhchredi.co.il/stream.mp3", "format": "mp3", "bitrate": 192 }
+      ]
+    },
+    {
+      "id": "kol-hagalil-haelyon", "nameHe": "קול הגליל העליון", "nameEn": "Kol HaGalil HaElyon", "shortName": "105.3", "color": "#546E7A",
+      "network": "local", "collections": ["local"], "rank": 410,
+      "fm": [105.3], "primaryFm": 105.3,
+      "aliases": ["הגליל העליון", "גליל", "kol hagalil", "upper galilee", "105.3"],
+      "website": "https://www.1053fm.co/",
+      "streams": [
+        { "url": "https://radio.streamgates.net/stream/galil", "format": "aac", "bitrate": 64 }
+      ]
+    },
+    {
+      "id": "kol-ramat-hasharon", "nameHe": "קול רמת השרון", "nameEn": "Kol Ramat HaSharon", "shortName": "103.6", "color": "#E0A412",
+      "network": "local", "collections": ["local"], "rank": 415,
+      "fm": [103.6], "primaryFm": 103.6,
+      "aliases": ["רמת השרון", "ramat hasharon", "103.6"],
+      "website": "https://www.1036.co.il/",
+      "logo": "https://files.cdn-files-a.com/uploads/11453265/800_6aa5258acc47e.png?aspect_ratio=1:1&width=180&format=png",
+      "streams": [
+        { "url": "https://radio.streamgates.net/stream/1036", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "kol-hashfela", "nameHe": "קול השפלה", "nameEn": "Kol HaShfela", "shortName": "שפלה", "color": "#E99B2F",
+      "network": "local", "collections": ["local"], "rank": 420,
+      "fm": [103.6], "primaryFm": 103.6,
+      "aliases": ["השפלה", "רחובות", "kol hashfela", "rehovot"],
+      "website": "https://www.1036kh.com/",
+      "streams": [
+        { "url": "https://radio.streamgates.net/stream/1036kh", "format": "aac", "bitrate": 64 }
+      ]
+    },
+    {
+      "id": "kol-hauniversita", "nameHe": "קול האוניברסיטה", "nameEn": "Kol HaUniversita", "shortName": "106.2", "color": "#263990",
+      "network": "local", "collections": ["local"], "rank": 425,
+      "fm": [106.2], "primaryFm": 106.2,
+      "aliases": ["רייכמן", "הבינתחומי", "reichman", "idc", "106.2"],
+      "website": "https://1062fm.co.il/",
+      "logo": "https://1062fm.co.il/assets/favicon/cropped-Favicon-PNG-512x512-1-180x180.png",
+      "streams": [
+        { "url": "https://1062onair.runi.ac.il/idc123.mp3", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "kol-rishonim", "nameHe": "קול ראשונים", "nameEn": "Kol Rishonim", "shortName": "ראשונים", "color": "#4FA4CA",
+      "network": "local", "collections": ["local"], "rank": 430,
+      "fm": [106.2], "primaryFm": 106.2,
+      "aliases": ["ראשון לציון", "ראשונים", "kol rishonim", "rishon"],
+      "website": "https://www.106-2.co.il/",
+      "streams": [
+        { "url": "https://live.ecast.co.il/stream/1062", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "kol-netanya", "nameHe": "קול נתניה", "nameEn": "Kol Netanya", "shortName": "נתניה", "color": "#C31F95",
+      "network": "local", "collections": ["local"], "rank": 435,
+      "fm": [106.0], "primaryFm": 106.0,
+      "aliases": ["נתניה", "netanya"],
+      "website": "https://www.netanya.ac.il/kol-netanya/",
+      "streams": [
+        { "url": "https://icecast.live/hls/kol_netanya/rkn_hls.m3u8", "format": "hls" }
+      ]
+    },
+    {
+      "id": "kol-yizreel", "nameHe": "קול יזרעאל", "nameEn": "Kol Yizre'el", "shortName": "יזרעאל", "color": "#0B846F",
+      "network": "local", "collections": ["local"], "rank": 440,
+      "fm": [106.0], "primaryFm": 106.0,
+      "aliases": ["יזרעאל", "עמק יזרעאל", "yizreel", "jezreel"],
+      "website": "https://radiokolyezreel.co.il/",
+      "logo": "https://radiokolyezreel.co.il/wp-content/uploads/2024/09/cropped-111-1-180x180.webp",
+      "streams": [
+        { "url": "https://radio.streamgates.net/stream/yezreel", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "kol-hakinneret", "nameHe": "קול הכנרת", "nameEn": "Kol HaKinneret", "shortName": "כנרת", "color": "#8CDF33",
+      "network": "local", "collections": ["local"], "rank": 445,
+      "fm": [106.0], "primaryFm": 106.0,
+      "aliases": ["כנרת", "הכנרת", "טבריה", "kinneret", "kineret"],
+      "website": "https://www.kinneret.ac.il/",
+      "streams": [
+        { "url": "https://radio.streamgates.net/stream/kinneret", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "kol-galim", "nameHe": "קול גלים", "nameEn": "Kol Galim", "shortName": "גלים", "color": "#3189D3",
+      "network": "local", "collections": ["local"], "rank": 450,
+      "fm": [106.0], "primaryFm": 106.0,
+      "aliases": ["גלים", "כפר גלים", "kol galim"],
+      "website": "https://www.kol-galim.co.il/",
+      "streams": [
+        { "url": "https://live.ecast.co.il/stream/galimlive", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "kol-ramla", "nameHe": "קול רמלה", "nameEn": "Kol Ramla", "shortName": "רמלה", "color": "#27B6ED",
+      "network": "local", "collections": ["local"], "rank": 455,
+      "fm": [106.0], "primaryFm": 106.0,
+      "aliases": ["רמלה", "ramla"],
+      "website": "https://ramle.org.il/",
+      "streams": [
+        { "url": "https://liveradio.co.il:7000/;" }
+      ]
+    },
+    {
+      "id": "kol-ness-ziona", "nameHe": "קול נס ציונה", "nameEn": "Kol Ness Ziona", "shortName": "נס ציונה", "color": "#ED6324",
+      "network": "local", "collections": ["local"], "rank": 460,
+      "fm": [106.0], "primaryFm": 106.0,
+      "aliases": ["נס ציונה", "ness ziona", "nes tziona"],
+      "website": "https://www.nzc.org.il/",
+      "streams": [
+        { "url": "https://liveradio.co.il:8865/stream" }
+      ]
+    },
+    {
+      "id": "radio-kesem", "nameHe": "רדיו קס״ם", "nameEn": "Radio Kesem", "shortName": "קס״ם", "color": "#0D858C",
+      "network": "local", "collections": ["local"], "rank": 465,
+      "fm": [106.0], "primaryFm": 106.0,
+      "aliases": ["קסם", "קס״ם", "חולון", "kesem", "hit"],
+      "website": "https://academic.hit.ac.il/sites/kesem106FM",
+      "streams": [
+        { "url": "https://cdn.cybercdn.live/Kessem_Radio/live/icecast.audio", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "radio-hevrati", "nameHe": "הרדיו החברתי", "nameEn": "HaRadio HaHevrati", "shortName": "חברתי", "color": "#ED8E26",
+      "network": "local", "collections": ["local", "music"], "rank": 470,
+      "aliases": ["הרדיו החברתי", "חברתי", "hevrati"],
+      "website": "https://radiohevrati.co.il/",
+      "logo": "https://radiohevrati.co.il/wp-content/uploads/2020/04/cropped-logo2-180x180.png",
+      "streams": [
+        { "url": "https://live.ecast.co.il/stream/hevrati", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "habayit-hamizrahi", "nameHe": "הבית המזרחי", "nameEn": "HaBayit HaMizrahi", "shortName": "הבית", "color": "#ED8E26",
+      "network": "digital", "collections": ["mizrahi"], "rank": 475,
+      "aliases": ["הבית המזרחי", "habayit hamizrahi"],
+      "website": "https://radiohevrati.co.il/musichevrati/",
+      "logo": "https://radiohevrati.co.il/wp-content/uploads/2020/04/cropped-logo2-180x180.png",
+      "streams": [
+        { "url": "https://live.ecast.co.il/stream/hevralink", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "bgu-radio", "nameHe": "רדיו BGU", "nameEn": "BGU Radio", "shortName": "BGU", "color": "#C9774F",
+      "network": "local", "collections": ["local", "music"], "rank": 480,
+      "aliases": ["בן גוריון", "אוניברסיטת בן גוריון", "bgu", "ben gurion"],
+      "website": "https://radio.bgu.ac.il/",
+      "streams": [
+        { "url": "https://bguradio.co/listen/bguradio/radio.mp3", "format": "mp3" }
+      ]
+    },
+    {
+      "id": "al-hagal-neurim", "nameHe": "על הגל – נעורים", "nameEn": "Al HaGal Neurim", "shortName": "נעורים", "color": "#0FAFB6",
+      "network": "local", "collections": ["local"], "rank": 485,
+      "aliases": ["על הגל", "נעורים", "הדסה נעורים", "neurim"],
+      "website": "https://radio.neurim.org.il/",
+      "logo": "https://radio.neurim.org.il/apple-touch-icon.png",
+      "streams": [
+        { "url": "https://icecast.live/hls/neurimfm/live.m3u8", "format": "hls" }
+      ]
+    },
+    {
+      "id": "kol-yaldei-yisrael", "nameHe": "קול ילדי ישראל", "nameEn": "Kol Yaldei Yisrael", "shortName": "ילדים", "color": "#1D619B",
+      "network": "local", "collections": ["local"], "rank": 490,
+      "aliases": ["ילדי ישראל", "ילדים", "kids", "kol yaldei israel"],
+      "website": "https://www.kolyaldeyisrael.co.il/",
+      "streams": [
+        { "url": "https://liveradio.co.il:9050/;" }
+      ]
+    },
+    {
+      "id": "kol-hagolan", "nameHe": "קול הגולן", "nameEn": "Kol HaGolan", "shortName": "גולן", "color": "#EEC22B",
+      "network": "local", "collections": ["local"], "rank": 495,
+      "aliases": ["גולן", "רמת הגולן", "golan", "kol hagolan"],
+      "website": "https://kolhagolan.co.il/",
+      "streams": [
+        { "url": "https://liveradio.co.il/kolhagolan", "format": "mp3" },
+        { "url": "https://liveradio.co.il:9010/;" }
+      ]
+    },
+    {
+      "id": "radio-al-karmel", "nameHe": "רדיו אל-כרמל", "nameEn": "Radio Al-Karmel", "shortName": "الكرمل", "color": "#300D9D",
+      "network": "local", "collections": ["arabic", "local"], "rank": 500,
+      "aliases": ["אל כרמל", "כרמל", "דלית אל כרמל", "الكرمل", "راديو الكرمل", "al karmel", "carmel"],
+      "website": "https://www.carmel-fm.co.il/",
+      "logo": "https://files.cdn-files-a.com/uploads/12318147/normal_6ab0fc9d16842.png?ratio=1:1&format=jpg",
+      "streams": [
+        { "url": "https://liveradio.co.il:1060/;" }
+      ]
+    },
+    {
+      "id": "radio-nahariya", "nameHe": "רדיו נהריה", "nameEn": "Radio Nahariya", "shortName": "נהריה", "color": "#EE2B69",
+      "network": "local", "collections": ["languages", "local"], "rank": 505,
+      "aliases": ["נהריה", "радио наария", "наария", "nahariya", "רוסית", "russian", "ukrainian"],
+      "website": "https://www.radionahariya.com/",
+      "streams": [
+        { "url": "https://cast.radionahariya.com:8443/main.mp3", "format": "mp3" }
+      ]
+    },
+    {
+      "id": "radio-savta", "nameHe": "רדיו סבתא", "nameEn": "Radio Savta", "shortName": "סבתא", "color": "#C93B10",
+      "network": "local", "collections": ["local", "music"], "rank": 510,
+      "aliases": ["סבתא", "מצפה רמון", "savta"],
+      "website": "https://www.radiosavta.com/",
+      "logo": "https://res.cloudinary.com/marik-shnitman/image/upload/f_auto,dpr_auto,q_auto/v1637258645/radiosavta/assets/ogImage.jpg",
+      "streams": [
+        { "url": "https://broadcast.radiosavta.com:8000/radio.mp3", "format": "mp3" }
+      ]
+    },
+    {
+      "id": "radio-azori", "nameHe": "רדיו אזורי", "nameEn": "Radio Azori", "shortName": "אזורי", "color": "#108DCB",
+      "network": "local", "collections": ["local", "music"], "rank": 515,
+      "aliases": ["אזורי", "azori"],
+      "website": "https://www.radio-azori.co.il/",
+      "streams": [
+        { "url": "https://live.ecast.co.il/stream/69fm/azori", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "radio-krayot", "nameHe": "רדיו קריות", "nameEn": "Radio Krayot", "shortName": "קריות", "color": "#C2A856",
+      "network": "local", "collections": ["local", "mizrahi"], "rank": 520,
+      "aliases": ["קריות", "krayot"],
+      "website": "https://krayot-fm.co.il/",
+      "logo": "https://krayot-fm.co.il/wp-content/uploads/2024/05/cropped-%D7%AA%D7%9E%D7%95%D7%A0%D7%94-%D7%A9%D7%9C-WhatsApp%E2%80%8F-2024-05-26-%D7%91%D7%A9%D7%A2%D7%94-23.25.01_8a60f74a-180x180.jpg",
+      "streams": [
+        { "url": "https://live.ecast.co.il/stream/krayotfm", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "kol-arim", "nameHe": "קול ערים", "nameEn": "Kol Arim", "shortName": "ערים", "color": "#2B61DD",
+      "network": "local", "collections": ["local", "mizrahi"], "rank": 525,
+      "aliases": ["קול ערים", "נשר", "kol arim"],
+      "website": "https://kol-arim.co.il/",
+      "logo": "https://kol-arim.co.il/wp-content/uploads/2025/06/KOL-ICON.png",
+      "streams": [
+        { "url": "https://radio.kolnesher.co.il:7777/;" }
+      ]
+    },
+    {
+      "id": "kol-hatzafon", "nameHe": "קול הצפון", "nameEn": "Kol HaTzafon", "shortName": "הצפון", "color": "#37474F",
+      "network": "local", "collections": ["local", "mizrahi"], "rank": 530,
+      "aliases": ["קול הצפון", "צפון", "kol hatzafon"],
+      "website": "https://kolhatzafon.online/",
+      "streams": [
+        { "url": "https://live.ecast.co.il/stream/khz", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "mevaser-tov", "nameHe": "מבשר טוב 770", "nameEn": "Mevaser Tov 770", "shortName": "770", "color": "#448EB5",
+      "network": "digital", "collections": ["religious", "music"], "rank": 535,
+      "aliases": ["מבשר טוב", "חב״ד", "חבד", "770", "mevaser tov", "chabad"],
+      "website": "https://www.770tv.org/",
+      "streams": [
+        { "url": "https://liveradio.co.il:7777/nsv" }
+      ]
+    },
+    {
+      "id": "radio-breslev", "nameHe": "רדיו ברסלב", "nameEn": "Radio Breslev", "shortName": "ברסלב", "color": "#D8D441",
+      "network": "digital", "collections": ["religious"], "rank": 540,
+      "aliases": ["ברסלב", "אהוד שדה", "breslev"],
+      "website": "http://radiobreslev.co.il/",
+      "streams": [
+        { "url": "https://stream.radiobreslev.co.il/live", "format": "mp3", "bitrate": 192 }
+      ]
+    },
+    {
+      "id": "kol-haemet", "nameHe": "כל האמת", "nameEn": "Kol HaEmet", "shortName": "האמת", "color": "#B42F16",
+      "network": "digital", "collections": ["religious"], "rank": 545,
+      "aliases": ["כל האמת", "kol haemet"],
+      "website": "http://www.kolhaemet.co.il/",
+      "streams": [
+        { "url": "https://stream.kolhaemet.co.il/live", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "idan-hateshuva", "nameHe": "עידן התשובה", "nameEn": "Idan HaTeshuva", "shortName": "עידן", "color": "#A27E10",
+      "network": "digital", "collections": ["religious", "mizrahi"], "rank": 550,
+      "aliases": ["עידן התשובה", "idan hateshuva"],
+      "website": "https://radio-idan.co.il/dati/",
+      "streams": [
+        { "url": "https://live.ecast.co.il/stream/radioneto2", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "kol-hanahal", "nameHe": "ברסלב קול הנחל", "nameEn": "Breslev Kol HaNahal", "shortName": "הנחל", "color": "#17B1EC",
+      "network": "digital", "collections": ["religious"], "rank": 555,
+      "aliases": ["קול הנחל", "ברסלב", "kol hanachal", "breslev"],
+      "website": "https://kol.hanachal.live/",
+      "streams": [
+        { "url": "https://cast4.asurahosting.com/proxy/yaniv/stream" }
+      ]
+    },
+    {
+      "id": "malchut-pe", "nameHe": "מלכות פה", "nameEn": "Malchut Pe", "shortName": "מלכות", "color": "#546E7A",
+      "network": "digital", "collections": ["religious"], "rank": 560,
+      "aliases": ["מלכות פה", "malchut pe"],
+      "website": "https://malchutpe.com/",
+      "streams": [
+        { "url": "https://streams.radio.co/sb47021c06/listen", "format": "mp3", "bitrate": 192 }
+      ]
+    },
+    {
+      "id": "kol-simcha", "nameHe": "קול שמחה", "nameEn": "Kol Simcha", "shortName": "שמחה", "color": "#EE5F2B",
+      "network": "digital", "collections": ["religious", "music"], "rank": 565,
+      "aliases": ["קול שמחה", "kol simcha"],
+      "website": "https://kolsimcha.online/",
+      "streams": [
+        { "url": "https://broadcast.adpronet.com/radio/8000/radio.mp3", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "kol-simcha-light", "nameHe": "קול שמחה – שקטים", "nameEn": "Kol Simcha Light", "shortName": "שקטים", "color": "#D96A40",
+      "network": "digital", "collections": ["religious", "music"], "rank": 570,
+      "aliases": ["קול שמחה שקטים", "שקטים", "kol simcha light"],
+      "website": "https://kolsimcha.online/",
+      "streams": [
+        { "url": "https://broadcast.adpronet.com/listen/kols_light/radio.mp3", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "kol-simcha-hits", "nameHe": "קול שמחה – להיטים", "nameEn": "Kol Simcha Hits", "shortName": "להיטים", "color": "#D96A40",
+      "network": "digital", "collections": ["religious", "music"], "rank": 575,
+      "aliases": ["קול שמחה להיטים", "kol simcha hits"],
+      "website": "https://kolsimcha.online/",
+      "streams": [
+        { "url": "https://broadcast.adpronet.com/listen/kshits/radio.mp3", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "lev-israel", "nameHe": "לב ישראל", "nameEn": "Lev Israel", "shortName": "לב", "color": "#2A236C",
+      "network": "digital", "collections": ["religious"], "rank": 580,
+      "aliases": ["לב ישראל", "lev israel"],
+      "website": "https://www.anafeam.co.il/",
+      "streams": [
+        { "url": "https://edge.mixlr.com/channel/fldua", "format": "mp3" }
+      ]
+    },
+    {
+      "id": "kol-hahalacha", "nameHe": "קול ההלכה", "nameEn": "Kol HaHalacha", "shortName": "הלכה", "color": "#D7A011",
+      "network": "digital", "collections": ["religious"], "rank": 585,
+      "aliases": ["קול ההלכה", "קו ההלכה", "halacha"],
+      "website": "https://kavhalacha.co.il/",
+      "logo": "https://kavhalacha.co.il/templates/joomla-israel/images/favicons/icon-180.png",
+      "streams": [
+        { "url": "https://broadcast.adpronet.com/radio/8050/radio.mp3", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "beshiur-chai", "nameHe": "בשיעור חי", "nameEn": "BeShiur Chai", "shortName": "שיעור", "color": "#BE6E4B",
+      "network": "digital", "collections": ["religious"], "rank": 590,
+      "aliases": ["בשיעור חי", "שיעורי תורה", "beshiur chai"],
+      "website": "https://www.emess.co.il/",
+      "streams": [
+        { "url": "https://live.kcm.fm/livetorani", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "breslev4u-daat", "nameHe": "ברסלב פוריו – דעת רבנו", "nameEn": "Breslev4U Daat Rabbeinu", "shortName": "דעת", "color": "#38A9E1",
+      "network": "digital", "collections": ["religious"], "rank": 595,
+      "aliases": ["ברסלב פוריו", "דעת רבנו", "breslev4u"],
+      "website": "https://breslevforyou.co.il/",
+      "logo": "https://breslevforyou.co.il/assets/favicon/favicon-180x180.png",
+      "streams": [
+        { "url": "https://cast.breslevforyou.co.il/listen/radiobreslev/radio.mp3", "format": "mp3" }
+      ]
+    },
+    {
+      "id": "breslev4u-halachot", "nameHe": "ברסלב פוריו – הלכות", "nameEn": "Breslev4U Halachot", "shortName": "הלכות", "color": "#38A9E1",
+      "network": "digital", "collections": ["religious"], "rank": 600,
+      "aliases": ["ברסלב פוריו", "הלכות", "דף יומי", "breslev4u"],
+      "website": "https://breslevforyou.co.il/",
+      "logo": "https://breslevforyou.co.il/assets/favicon/favicon-180x180.png",
+      "streams": [
+        { "url": "https://cast.breslevforyou.co.il/listen/halachot/radio.mp3", "format": "mp3" }
+      ]
+    },
+    {
+      "id": "breslev4u-shorts", "nameHe": "ברסלב פוריו – קצר וקולע", "nameEn": "Breslev4U Shorts", "shortName": "קצר", "color": "#38A9E1",
+      "network": "digital", "collections": ["religious"], "rank": 605,
+      "aliases": ["ברסלב פוריו", "קצר וקולע", "breslev4u"],
+      "website": "https://breslevforyou.co.il/",
+      "logo": "https://breslevforyou.co.il/assets/favicon/favicon-180x180.png",
+      "streams": [
+        { "url": "https://cast.breslevforyou.co.il/listen/shorts/radio.mp3", "format": "aac", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "radio-shabazi", "nameHe": "רדיו שבזי", "nameEn": "Radio Shabazi", "shortName": "שבזי", "color": "#ED4522",
+      "network": "digital", "collections": ["religious", "mizrahi"], "rank": 610,
+      "aliases": ["שבזי", "נוסח תימן", "תימני", "shabazi", "yemenite"],
+      "website": "https://nosachteiman.co.il/",
+      "streams": [
+        { "url": "https://stream.zeno.fm/fdvcya6ewqruv", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "radio-menta", "nameHe": "רדיו מנטה", "nameEn": "Radio Menta", "shortName": "מנטה", "color": "#AE973D",
+      "network": "digital", "collections": ["mizrahi"], "rank": 615,
+      "aliases": ["מנטה", "menta"],
+      "website": "https://menta-fm.co.il/",
+      "logo": "https://menta-fm.co.il/wp-content/uploads/2022/06/hW8pW64guN1HWpos9rPg0aCCnX2ugFYjRydVjqf3-1-180x150.png",
+      "streams": [
+        { "url": "https://menta-fm.co.il/radio/", "format": "mp3", "bitrate": 96 }
+      ]
+    },
+    {
+      "id": "radio-neto", "nameHe": "רדיו נטו", "nameEn": "Radio Neto", "shortName": "נטו", "color": "#ED762C",
+      "network": "digital", "collections": ["mizrahi"], "rank": 620,
+      "aliases": ["נטו", "רדיו עידן", "neto"],
+      "website": "https://radio-idan.co.il/",
+      "logo": "https://radio-idan.co.il/storage/2026/04/cropped-150-180x180.png",
+      "streams": [
+        { "url": "https://live.ecast.co.il/stream/radioneto1", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "noshmim-mizrahit", "nameHe": "נושמים מזרחית", "nameEn": "Noshmim Mizrahit", "shortName": "נושמים", "color": "#2381CA",
+      "network": "digital", "collections": ["mizrahi"], "rank": 625,
+      "aliases": ["נושמים מזרחית", "מזרחית", "noshmim", "mizrahit fm"],
+      "website": "https://mizrahit.fm/",
+      "logo": "https://mizrahit.fm/wp-content/uploads/2019/04/logo.png",
+      "streams": [
+        { "url": "https://rs.mizrahit.fm:7777/;stream", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "noshmim-ahava", "nameHe": "נושמים אהבה", "nameEn": "Noshmim Ahava", "shortName": "אהבה", "color": "#1848B1",
+      "network": "digital", "collections": ["mizrahi", "music"], "rank": 630,
+      "aliases": ["נושמים אהבה", "שירי אהבה", "noshmim ahava"],
+      "website": "https://www.alllove.co.il/",
+      "logo": "https://www.alllove.co.il/wp-content/uploads/2026/03/cropped-%D7%9C%D7%95%D7%92%D7%95-%D7%A0%D7%95%D7%A9%D7%9E%D7%99%D7%9D-%D7%90%D7%94%D7%91%D7%94-%D7%A8%D7%90%D7%A9%D7%99-1-180x180.jpeg",
+      "streams": [
+        { "url": "https://radio.alllove.co.il/" }
+      ]
+    },
+    {
+      "id": "radio-hamizrah", "nameHe": "רדיו המזרח", "nameEn": "Radio HaMizrah", "shortName": "המזרח", "color": "#704E27",
+      "network": "digital", "collections": ["mizrahi"], "rank": 635,
+      "aliases": ["המזרח", "hamizrah"],
+      "website": "https://radiohamizrah.co.il/",
+      "logo": "https://radiohamizrah.co.il/wp-content/uploads/logos-mezrahi-new.jpg",
+      "streams": [
+        { "url": "https://liveradio.co.il:9089/stream" }
+      ]
+    },
+    {
+      "id": "ketzev-mizrahit", "nameHe": "קצב מזרחית", "nameEn": "Ketzev Mizrahit", "shortName": "קצב", "color": "#8F5312",
+      "network": "digital", "collections": ["mizrahi"], "rank": 640,
+      "aliases": ["קצב מזרחית", "ketzev mizrahit"],
+      "website": "https://ketzev-mizrahit.co.il/",
+      "logo": "https://www.ketzev-mizrahit.co.il/km-logo-original-180.png?v=43258-20260930",
+      "streams": [
+        { "url": "https://liveradio.co.il:9040/stream" }
+      ]
+    },
+    {
+      "id": "ketzev-yam-tichoni", "nameHe": "קצב ים תיכוני", "nameEn": "Ketzev Yam Tichoni", "shortName": "ים תיכוני", "color": "#D34665",
+      "network": "digital", "collections": ["mizrahi"], "rank": 645,
+      "aliases": ["קצב ים תיכוני", "ketzev yam tichoni", "mediterranean rhythm"],
+      "website": "https://www.ketzevyamtichoni.co.il/",
+      "streams": [
+        { "url": "https://liveradio.co.il:1040/;" }
+      ]
+    },
+    {
+      "id": "holmim-yam-tichoni", "nameHe": "חולמים ים תיכוני", "nameEn": "Holmim Yam Tichoni", "shortName": "חולמים", "color": "#17B2E9",
+      "network": "digital", "collections": ["mizrahi"], "rank": 650,
+      "aliases": ["חולמים", "holmim"],
+      "website": "https://holmimyamtichni.co.il/",
+      "logo": "https://holmimyamtichni.co.il/wp-content/uploads/2025/12/%D7%A8%D7%93%D7%99%D7%95-%D7%9C%D7%95%D7%92%D7%95-300x300.jpg",
+      "streams": [
+        { "url": "https://liveradio.co.il:8110/stream" }
+      ]
+    },
+    {
+      "id": "diki-mizrahit", "nameHe": "שירי דיכאון ונשמה", "nameEn": "Diki Mizrahit", "shortName": "דיכאון", "color": "#25E4A2",
+      "network": "digital", "collections": ["mizrahi"], "rank": 655,
+      "aliases": ["שירי דיכאון", "דיכאון", "diki"],
+      "website": "https://diki-mizrahit.co.il/",
+      "logo": "https://diki-mizrahit.co.il/wp-content/uploads/2021/04/cropped-diki-logo-official-180x180.jpg",
+      "streams": [
+        { "url": "https://radio.diki-mizrahit.co.il/", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "mizrah-yashan", "nameHe": "מזרח ישן", "nameEn": "Mizrah Yashan", "shortName": "מזרח ישן", "color": "#805526",
+      "network": "digital", "collections": ["mizrahi"], "rank": 660,
+      "aliases": ["מזרח ישן", "mizrah yashan"],
+      "streams": [
+        { "url": "https://cast5.asurahosting.com/proxy/idan/stream" }
+      ]
+    },
+    {
+      "id": "lev-haeir", "nameHe": "לב העיר", "nameEn": "Lev HaIr", "shortName": "לב העיר", "color": "#D68742",
+      "network": "digital", "collections": ["mizrahi"], "rank": 665,
+      "aliases": ["לב העיר", "lev hair"],
+      "website": "https://lev-haeir.co.il/",
+      "logo": "https://lev-haeir.co.il/wp-content/uploads/cropped-%D7%A8%D7%93%D7%99%D7%95-%D7%9C%D7%91-%D7%94%D7%A2%D7%99%D7%A8-%D7%9C%D7%95%D7%92%D7%95-180x180.jpg",
+      "streams": [
+        { "url": "https://liveradio.co.il:7050/stream" }
+      ]
+    },
+    {
+      "id": "radio-angelika", "nameHe": "רדיו אנג׳ליקה", "nameEn": "Radio Angelika", "shortName": "אנג׳ליקה", "color": "#1CA035",
+      "network": "digital", "collections": ["mizrahi"], "rank": 670,
+      "aliases": ["אנג׳ליקה", "אנגליקה", "angelika"],
+      "website": "https://radioangelika.com/",
+      "logo": "https://radioangelika.com/wp-content/themes/angelika/assets/img/og-1200x630.png",
+      "streams": [
+        { "url": "https://radioangelika.com/stream", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "kahol-lavan", "nameHe": "רדיו כחול לבן", "nameEn": "Radio Kahol Lavan", "shortName": "כחול לבן", "color": "#2BA2EE",
+      "network": "digital", "collections": ["mizrahi"], "rank": 675,
+      "aliases": ["כחול לבן", "kahol lavan", "blue white"],
+      "website": "https://www.radiokahollavan.co.il/",
+      "streams": [
+        { "url": "https://radiokahollavan.com/stream", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "martit", "nameHe": "מרטיט מיתר בלב", "nameEn": "Martit", "shortName": "מרטיט", "color": "#D21F2A",
+      "network": "digital", "collections": ["mizrahi"], "rank": 680,
+      "aliases": ["מרטיט", "martit"],
+      "website": "https://radio-martit-m-b.co.il/",
+      "logo": "https://radio-martit-m-b.co.il/wp-content/uploads/2019/04/cropped-logo12-180x180.png",
+      "streams": [
+        { "url": "https://liveradio.co.il:9030/stream" }
+      ]
+    },
+    {
+      "id": "hadash-al-hagal", "nameHe": "חדש על הגל", "nameEn": "Hadash Al HaGal", "shortName": "חדש", "color": "#D21F2A",
+      "network": "digital", "collections": ["mizrahi"], "rank": 685,
+      "aliases": ["חדש על הגל", "hadash al hagal"],
+      "website": "https://radio-martit-m-b.co.il/",
+      "logo": "https://radio-martit-m-b.co.il/wp-content/uploads/2019/04/cropped-logo12-180x180.png",
+      "streams": [
+        { "url": "https://liveradio.co.il:8020/;" }
+      ]
+    },
+    {
+      "id": "radio-5", "nameHe": "רדיו 5", "nameEn": "Radio 5", "shortName": "5", "color": "#126FD7",
+      "network": "digital", "collections": ["mizrahi", "music"], "rank": 690,
+      "aliases": ["רדיו 5", "רדיו פאן", "radio 5"],
+      "website": "https://radio5.co.il/",
+      "logo": "https://radio5.co.il/wp-content/uploads/2026/11/cropped-%D7%9C%D7%95%D7%92%D7%95-%D7%A8%D7%93%D7%99%D7%95-5-180x180.jpg",
+      "streams": [
+        { "url": "https://liveradio.co.il:8070/stream" }
+      ]
+    },
+    {
+      "id": "radio-yasoo", "nameHe": "רדיו יאסו", "nameEn": "Radio Yasoo", "shortName": "יאסו", "color": "#0E87AF",
+      "network": "digital", "collections": ["mizrahi"], "rank": 695,
+      "aliases": ["יאסו", "יווני", "greek", "yasoo"],
+      "website": "https://www.radio-yasoo.com/",
+      "streams": [
+        { "url": "https://liveradio.co.il/radioyasoo", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "dvash-yevani", "nameHe": "דבש יווני", "nameEn": "Dvash Yevani", "shortName": "דבש", "color": "#45D3C1",
+      "network": "digital", "collections": ["mizrahi"], "rank": 700,
+      "aliases": ["דבש יווני", "יווני", "greek"],
+      "website": "https://greek.mozello.co.il/",
+      "streams": [
+        { "url": "https://liveradio.co.il:9060/stream" }
+      ]
+    },
+    {
+      "id": "radio-dante", "nameHe": "רדיו דנטה", "nameEn": "Radio Dante", "shortName": "דנטה", "color": "#0C2C83",
+      "network": "digital", "collections": ["mizrahi"], "rank": 705,
+      "aliases": ["דנטה", "יווני", "greek", "dante"],
+      "website": "https://radio-dante.mozello.co.il/",
+      "streams": [
+        { "url": "https://s4.myradiostream.com/8674/listen.mp3", "format": "mp3", "bitrate": 96 }
+      ]
+    },
+    {
+      "id": "kahol-yavan", "nameHe": "כחול יוון", "nameEn": "Kahol Yavan", "shortName": "יוון", "color": "#37474F",
+      "network": "digital", "collections": ["mizrahi"], "rank": 710,
+      "aliases": ["כחול יוון", "יווני", "greek", "blue greece"],
+      "website": "https://leylotyavan.co.il/",
+      "streams": [
+        { "url": "https://icecast.live/livegreece_aac", "format": "aac", "bitrate": 96 }
+      ]
+    },
+    {
+      "id": "zlilei-hakrayot", "nameHe": "צלילי הקריות", "nameEn": "Zlilei HaKrayot", "shortName": "צלילים", "color": "#E2B912",
+      "network": "digital", "collections": ["mizrahi", "music"], "rank": 715,
+      "aliases": ["צלילי הקריות", "zlilei hakrayot"],
+      "streams": [
+        { "url": "https://sweb.co.il:8048/;stream.mp3" }
+      ]
+    },
+    {
+      "id": "radio-one-mizrahi", "nameHe": "רדיו one", "nameEn": "Radio One", "shortName": "one", "color": "#D31B11",
+      "network": "digital", "collections": ["mizrahi"], "rank": 720,
+      "aliases": ["רדיו וואן", "קצב המזרח", "radio one"],
+      "website": "https://radio-one.co.il/",
+      "streams": [
+        { "url": "https://sweb.co.il:8036/stream" }
+      ]
+    },
+    {
+      "id": "radio-bardugo", "nameHe": "רדיו ברדוגו", "nameEn": "Radio Bardugo", "shortName": "ברדוגו", "color": "#546E7A",
+      "network": "digital", "collections": ["music", "mizrahi"], "rank": 725,
+      "aliases": ["ברדוגו", "bardugo"],
+      "website": "https://bardugogroup-live.co.il/",
+      "logo": "https://bardugogroup-live.co.il/wp-content/uploads/2025/01/bardugo1-200x200.png",
+      "streams": [
+        { "url": "https://securestreams.autopo.st:2572/;" }
+      ]
+    },
+    {
+      "id": "radio-beat", "nameHe": "רדיו ביט", "nameEn": "Radio Beat", "shortName": "ביט", "color": "#74B40F",
+      "network": "digital", "collections": ["music"], "rank": 730,
+      "aliases": ["ביט", "radio beat"],
+      "website": "http://www.radio-beat.com/",
+      "streams": [
+        { "url": "https://live.radio-beat.com/stream1", "format": "mp3", "bitrate": 128 },
+        { "url": "http://live.radio-beat.com/stream1", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "kol-halev", "nameHe": "קול הלב", "nameEn": "Kol HaLev", "shortName": "הלב", "color": "#2B70EE",
+      "network": "digital", "collections": ["music"], "rank": 735,
+      "aliases": ["קול הלב", "kol halev"],
+      "website": "http://www.kolhalev.com/",
+      "streams": [
+        { "url": "https://us1.streamingpulse.com/ssl/KolHalev", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "radio-love", "nameHe": "רדיו שירי אהבה", "nameEn": "Love Songs Radio", "shortName": "שירי אהבה", "color": "#D6111D",
+      "network": "digital", "collections": ["music"], "rank": 740,
+      "aliases": ["שירי אהבה", "אהבה", "love songs"],
+      "website": "https://radiolove.co.il/",
+      "logo": "https://radiolove.co.il/wp-content/uploads/2020/03/cropped-Love-Radio-logo-2012-180x180.png",
+      "streams": [
+        { "url": "https://liveradio.co.il/radiolove", "format": "mp3", "bitrate": 320 }
+      ]
+    },
+    {
+      "id": "radio-sol", "nameHe": "רדיו סול", "nameEn": "Radio Sol", "shortName": "סול", "color": "#121B7C",
+      "network": "digital", "collections": ["music"], "rank": 745,
+      "aliases": ["סול", "radio sol"],
+      "website": "https://radiosol.co.il/",
+      "logo": "https://radiosol.co.il/wp-content/uploads/podcast1/2025/10/radiosolLogo2025-icon.webp",
+      "streams": [
+        { "url": "https://radio.streamgates.net/stream/sol", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "radio-sahar", "nameHe": "רדיו סהר", "nameEn": "Radio Sahar", "shortName": "סהר", "color": "#B91B2B",
+      "network": "digital", "collections": ["music"], "rank": 750,
+      "aliases": ["סהר", "radio sahar"],
+      "website": "https://radiosahar.co.il/",
+      "logo": "https://radiosahar.co.il/images/favicon.png",
+      "streams": [
+        { "url": "https://live.ecast.co.il/stream/sahar", "format": "mp3", "bitrate": 320 }
+      ]
+    },
+    {
+      "id": "69fm", "nameHe": "69FM", "nameEn": "69FM", "shortName": "69", "color": "#CEA711",
+      "network": "digital", "collections": ["music"], "rank": 755,
+      "aliases": ["69", "69fm"],
+      "website": "https://69fm.co.il/",
+      "streams": [
+        { "url": "https://live.ecast.co.il/stream/69fm", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "musikef-69", "nameHe": "מוסיכיף 69FM", "nameEn": "Musikef 69FM", "shortName": "מוסיכיף", "color": "#E57313",
+      "network": "digital", "collections": ["music"], "rank": 760,
+      "aliases": ["מוסיכיף", "musikef"],
+      "website": "https://www.radio69fm.com/",
+      "streams": [
+        { "url": "https://a2.asurahosting.com:6290/radio.mp3" }
+      ]
+    },
+    {
+      "id": "radio-mania", "nameHe": "רדיו מאניה", "nameEn": "Radio Mania", "shortName": "מאניה", "color": "#EE862B",
+      "network": "digital", "collections": ["music"], "rank": 765,
+      "aliases": ["מאניה", "radio mania", "oldies"],
+      "website": "https://www.radio-mania.co.il/",
+      "logo": "https://www.radio-mania.co.il/wp-content/uploads/2020/05/%D7%9C%D7%95%D7%92%D7%95-%D7%A8%D7%93%D7%99%D7%95-%D7%9E%D7%A0%D7%99%D7%94.png",
+      "streams": [
+        { "url": "https://cast.ereznet.co.il/radio/8030/radio.mp3", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "dudi-fm", "nameHe": "דודי FM", "nameEn": "Dudi FM", "shortName": "דודי", "color": "#358DE4",
+      "network": "digital", "collections": ["music"], "rank": 770,
+      "aliases": ["דודי", "dudi"],
+      "website": "https://www.dudi-fm.co.il/",
+      "streams": [
+        { "url": "https://live.ecast.co.il/stream/dudifm", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "harokdim", "nameHe": "רדיו הרוקדים", "nameEn": "HaRokdim", "shortName": "הרוקדים", "color": "#34B86D",
+      "network": "digital", "collections": ["music"], "rank": 775,
+      "aliases": ["ריקודי עם", "הרוקדים", "folk dance", "harokdim"],
+      "website": "https://radio.harokdim.org/",
+      "logo": "https://radio.harokdim.org/LogoRadio.jpg",
+      "streams": [
+        { "url": "https://live.ecast.co.il:8022/stream", "format": "aac", "bitrate": 64 }
+      ]
+    },
+    {
+      "id": "salsa-tel-aviv", "nameHe": "סלסה תל אביב", "nameEn": "Salsa Tel Aviv", "shortName": "סלסה", "color": "#ED602B",
+      "network": "digital", "collections": ["music"], "rank": 780,
+      "aliases": ["סלסה", "לטינית", "salsa", "latin"],
+      "streams": [
+        { "url": "https://liveradio.co.il:8000/;" }
+      ]
+    },
+    {
+      "id": "efi-log", "nameHe": "רדיו אפי-לוג", "nameEn": "Radio Efi-Log", "shortName": "אפי-לוג", "color": "#0B648A",
+      "network": "digital", "collections": ["music"], "rank": 785,
+      "aliases": ["אפי לוג", "efi log"],
+      "website": "https://radio-efi-log.co.il/",
+      "streams": [
+        { "url": "https://liveradio.co.il:1140/;" }
+      ]
+    },
+    {
+      "id": "ivri-6", "nameHe": "עברי שש", "nameEn": "Ivri 6", "shortName": "עברי", "color": "#0EA83D",
+      "network": "digital", "collections": ["music"], "rank": 790,
+      "aliases": ["עברי שש", "שירים עבריים", "ivri 6"],
+      "website": "https://ivri6.net/",
+      "streams": [
+        { "url": "https://streaming.radio.co/sa06221901/listen", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "radio-plus", "nameHe": "רדיו פלוס", "nameEn": "Radio Plus", "shortName": "פלוס", "color": "#EE982B",
+      "network": "digital", "collections": ["music"], "rank": 795,
+      "aliases": ["פלוס", "radio plus"],
+      "website": "https://www.radioplus.co.il/",
+      "streams": [
+        { "url": "https://s3.yesstreaming.net:17049/stream", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "ze-rock", "nameHe": "זה רוק", "nameEn": "Ze Rock", "shortName": "זה רוק", "color": "#37474F",
+      "network": "digital", "collections": ["music"], "rank": 800,
+      "aliases": ["זה רוק", "רוק", "ze rock", "rock"],
+      "website": "https://zerockradio.com/",
+      "logo": "https://upload.wikimedia.org/wikipedia/he/4/45/Radio_Ze_rock.jpg",
+      "streams": [
+        { "url": "https://rocky.kupernet.com/stream", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "hits-israel", "nameHe": "היטס ישראל", "nameEn": "Hits Israel", "shortName": "היטס", "color": "#2B91EE",
+      "network": "digital", "collections": ["music"], "rank": 805,
+      "aliases": ["היטס", "hits israel"],
+      "website": "https://hitsil.com/",
+      "streams": [
+        { "url": "https://icecast.live/hitsil" }
+      ]
+    },
+    {
+      "id": "up2dance", "nameHe": "Up2Dance", "nameEn": "Up2Dance", "shortName": "Up2", "color": "#2BEE2B",
+      "network": "digital", "collections": ["music"], "rank": 810,
+      "aliases": ["דאנס", "dance", "up2dance"],
+      "website": "https://up2dance.com/",
+      "logo": "https://up2dance.com/wp-content/uploads/2021/01/Up2Dance-Radio-01-01.png",
+      "streams": [
+        { "url": "https://icecast.live/up2dance", "format": "aac", "bitrate": 96 }
+      ]
+    },
+    {
+      "id": "streetstune", "nameHe": "Streetstune", "nameEn": "Streetstune", "shortName": "Streets", "color": "#37474F",
+      "network": "digital", "collections": ["music"], "rank": 815,
+      "aliases": ["אלקטרונית", "electronic", "streetstune"],
+      "website": "https://www.streetstune.com/",
+      "logo": "https://i0.wp.com/www.streetstune.com/wp-content/uploads/2023/02/cropped-fa.png?fit=180%2C180&ssl=1",
+      "streams": [
+        { "url": "https://live.ecast.co.il/stream/streetstune", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "hakol-shelanu", "nameHe": "הקול שלנו", "nameEn": "Israeli Voice Radio", "shortName": "הקול", "color": "#273792",
+      "network": "digital", "collections": ["music"], "rank": 820,
+      "aliases": ["הקול שלנו", "israeli voice"],
+      "website": "https://israelivoiceradio.co.il/",
+      "logo": "https://israelivoiceradio.co.il/wp-content/uploads/2025/01/ivr-icon-2025-300x300.png",
+      "streams": [
+        { "url": "https://icecast.live/ivr" }
+      ]
+    },
+    {
+      "id": "radio-fix", "nameHe": "רדיו פיקס 2525", "nameEn": "Radio Fix 2525", "shortName": "פיקס", "color": "#5986C0",
+      "network": "digital", "collections": ["music"], "rank": 825,
+      "aliases": ["פיקס", "radio fix"],
+      "website": "https://radiofix2525.co.il/",
+      "streams": [
+        { "url": "https://stream3.rcast.net/72648", "format": "mp3", "bitrate": 96 }
+      ]
+    },
+    {
+      "id": "metsiot-ivrit", "nameHe": "מציאות – נוסטלגיה עברית", "nameEn": "Metsiot Hebrew Oldies", "shortName": "מציאות", "color": "#AA5C40",
+      "network": "digital", "collections": ["music"], "rank": 830,
+      "aliases": ["מציאות", "נוסטלגיה עברית", "metsiot"],
+      "website": "https://metsiot.com/",
+      "logo": "https://metsiot.com/wp-content/uploads/2020/11/cropped-%D7%9C%D7%95%D7%92%D7%95-%D7%A8%D7%93%D7%99%D7%95-%D7%9E%D7%A6%D7%99%D7%90%D7%95%D7%AA-1-300x300.png",
+      "streams": [
+        { "url": "https://carina.streamerr.co/stream/metsiot2", "format": "mp3", "bitrate": 320 }
+      ]
+    },
+    {
+      "id": "metsiot-loazit", "nameHe": "מציאות – נוסטלגיה לועזית", "nameEn": "Metsiot Oldies", "shortName": "Oldies", "color": "#AA5C40",
+      "network": "digital", "collections": ["music"], "rank": 835,
+      "aliases": ["מציאות", "נוסטלגיה לועזית", "oldies", "metsiot"],
+      "website": "https://metsiot.com/en/english/",
+      "logo": "https://metsiot.com/wp-content/uploads/2020/11/cropped-%D7%9C%D7%95%D7%92%D7%95-%D7%A8%D7%93%D7%99%D7%95-%D7%9E%D7%A6%D7%99%D7%90%D7%95%D7%AA-1-300x300.png",
+      "streams": [
+        { "url": "https://carina.streamerr.co/stream/metsiot1", "format": "mp3", "bitrate": 320 }
+      ]
+    },
+    {
+      "id": "har-hacarmel", "nameHe": "רדיו הר הכרמל", "nameEn": "Radio Har HaCarmel", "shortName": "הר הכרמל", "color": "#DE8F3A",
+      "network": "digital", "collections": ["music"], "rank": 840,
+      "aliases": ["הר הכרמל", "har carmel"],
+      "streams": [
+        { "url": "https://15113.live.streamtheworld.com/SAM04AAC608_SC", "format": "mp3", "bitrate": 64 }
+      ]
+    },
+    {
+      "id": "radio-g18", "nameHe": "רדיו G18", "nameEn": "Radio G18", "shortName": "G18", "color": "#B72637",
+      "network": "digital", "collections": ["languages", "music"], "rank": 845,
+      "aliases": ["גאורגית", "גרוזינית", "georgian", "g18"],
+      "website": "https://www.ge18isnews.com/",
+      "streams": [
+        { "url": "https://cast.ereznet.co.il/listen/irma/radio.mp3", "format": "mp3", "bitrate": 128 }
+      ]
+    },
+    {
+      "id": "bb-vostok", "nameHe": "רדיו ב.ב. ווסטוק", "nameEn": "Radio B.B. Vostok", "shortName": "ווסטוק", "color": "#2B70C5",
+      "network": "digital", "collections": ["languages"], "rank": 850,
+      "aliases": ["בוכרית", "בוכרי", "bukharian", "vostok"],
+      "website": "https://55radio.com/",
+      "logo": "https://55radio.com/apple-icon.png?apple-icon.0vep_6y7ahf48.png",
+      "streams": [
+        { "url": "https://liveradio.co.il:1100/stream", "format": "mp3", "bitrate": 128 }
       ]
     }
   ]

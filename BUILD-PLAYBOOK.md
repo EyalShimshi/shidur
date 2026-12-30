@@ -293,6 +293,9 @@ Commit messages say why, not just what. One round is one commit, or a few.
 | Read the error page before blaming your code | Logos failed locally with HTTP 429. Wikimedia's error page named the office's shared IP address, so the fault was the network, not the app; the loader still learned to back off |
 | An `https` address can redirect to `http` | Eco99's `https` stream redirected to plain `http`. The live site played it only because Chrome upgraded the redirect back to `https`; the local smoke test, on plain `http`, failed, and the station list got a direct `https` address |
 | A project site inherits the owner's domain | A repository's GitHub Pages site appears at `<custom domain>/<repo>/` once the owner's user site has a custom domain, with no DNS changes |
+| Directories carry their own tags | RLive's stream addresses carried `dist=rlive`, `provider=rlive` and AdsWizz parameters; the station list uses the clean addresses, checked one by one |
+| A "radio" stream can be video | Two campus stations stream their studio camera (up to 4.5 Mbps); reading the HLS segments' stream types caught it before they were added |
+| Probe streams one at a time | Playing six streams at once in six headless-Chrome tabs timed most of them out, even with Chrome's background-media flags; one at a time, the same addresses played |
 
 ## Appendix A: Round summary
 

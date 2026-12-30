@@ -1,7 +1,7 @@
 Shidur is a free, open-source app for listening to live Israeli radio. No ads, no account, no tracking.
 
 LISTEN
-• 27 Israeli stations: Kan's stations, Galei Tzahal and Galgalatz, regional stations such as 103FM, Eco99 and Radio Darom, and religious and Arabic-language stations
+• Over 140 Israeli stations: Kan's stations, Galei Tzahal and Galgalatz, every regional station such as 103FM, Eco99 and Radio Darom, local and campus stations, and online stations in Hebrew, Arabic, Russian and more
 • Stations start fast, and switch to a backup address on their own when one fails
 • Skips the ad or jingle some stations play every time you tune in
 • Song titles when the station sends them

@@ -64,15 +64,21 @@ Release builds are shrunk and obfuscated by R8, which makes them smaller and fas
 - **The weekly Station check** (Actions → *Station check*, every Monday, or run it by hand) tests every stream and logo address. It opens one issue labeled `station-check` that lists what fails, and closes it when everything works again. It runs on GitHub's servers outside Israel, so confirm a failure on a phone before removing an address.
 - **Users** report problems from the app (Report a problem) or with the issue forms *A station doesn't play* and *Suggest a station*.
 
-**Finding a new stream address:** the station's website usually plays it. Search the page source for `.mp3`, `.aac`, `icecast`, `m3u8` or `<audio src=`. Then check it with `./tools/check-streams.ps1`.
+**Finding a new stream address:** the station's website usually plays it. Search the page source for `.mp3`, `.aac`, `icecast`, `m3u8` or `<audio src=`. Directories such as RLive's station pages and [Radio Browser](https://www.radio-browser.info/) list many addresses too; prefer the station's own server. Then check it with `./tools/check-streams.ps1`, and on the web with **Actions → Web app → Run workflow → Try every station**.
 
 ## Station list
 
 - Stations live in `app/src/main/assets/catalog.json`. Raise `catalogVersion` with every change; installed apps download the newer list from `main` (public repository only).
-- `logo` must point to a PNG, JPEG or WebP image (Wikimedia's PNG thumbnails of SVG files work). The app skips images smaller than 96 px. Radio Jerusalem has no usable logo yet.
+- **Collections** are the Home screen's shelves and Browse's chips: `kan`, `idf`, `news`, `music`, `mizrahi`, `regional` (licensed by the Second Authority), `local` (community and campus stations, mostly on the educational 106FM frequencies), `religious`, `arabic` and `languages`. A station can be in several. `rank` orders stations everywhere, lowest first: the national and regional FM stations, then online channels.
+- **Adding a station:**
+  - It needs at least one `https` stream. The web version can't play plain http on its secure page, and a web unit test fails if a station has none.
+  - Use the station's own public stream, not another app's relay. Remove distributor and ad-tracking parameters such as `dist=`, `provider=`, `awCollectionId=` and `nocache=`.
+  - Check that the stream is audio only. Some campus stations stream their studio camera at several Mbps; leave those out. Kan 11, Kan Educational and Channel 14 use their servers' audio-only rendition (`…/playlist.m3u8?bitrate=128000&audioId=1&renditions`).
+  - Give it a `color` from its logo, and a `shortName` of a few characters (the frequency for FM stations, or a word), which the app shows when there's no logo.
+- `logo` must point to a PNG, JPEG or WebP image (Wikimedia's PNG thumbnails of SVG files work). The app skips images smaller than 96 px. Stations without one show their short name on their color.
   - The app makes each logo square: a solid tile or badge (such as Galgalatz's purple tile) fills the square with its own color, and other logos lose their empty margins and sit on their own background color, or on white.
   - The rules are in `LogoNormalizer` (`StationLogos.kt`); raise its `VERSION` when changing them, so saved logos are made again.
-  - A photo instead of a logo looks bad. The station's website usually has the real logo (look for `og:image` or `apple-touch-icon`).
+  - A photo instead of a logo looks bad. The station's website usually has the real logo (look for `apple-touch-icon` or `og:image`), but check it's the station's own and not its city's or college's, and keep it small: a logo over about 300 KB is a waste of every listener's data.
 - Kan's stations play first from Kan's own HLS streams on `kancdn.medonecdn.net`: the addresses Kan's website player uses (search its pages for `livehls`). Each station's master playlist lists one 192 kbps AAC rendition; the catalog points straight at that media playlist (`…/playlist.m3u8?bitrate=192000&audioId=1&lang=pol&renditions`), because ExoPlayer would otherwise load the same audio twice. These streams have no per-listener ads: every listener gets the same clock-named segments.
 - Triton (StreamTheWorld) is Kan's fallback. Its ads (11–14 s, rotating) are inserted into each new connection; after one, Triton's frequency cap often skips the next. The Triton addresses ask for a 60-second opening burst (`?burst-time=60`; Triton caps it, ~26–29 s for Kan) and are marked `introSeconds: 60`, so the ad arrives at once and the app starts 5 seconds before the newest audio. Triton's default burst (~11 s) is too short for that. To find or check a mount, open `https://playerservices.streamtheworld.com/api/livestream?station=KAN_BET&transports=http&version=1.9`; Makan's mount is `RADIO_MAKAN`. Documentation: [playback buffer](https://help.tritondigital.com/docs/triton-digital-streaming-specification-playback-buffer), [stream connection](https://help.tritondigital.com/docs/player-streaming-connection).
 - `introSeconds` on a stream: the length of the clip (an ad or jingle) its server sends every new listener before the live audio, plus about half a second; for ads of varying length, the most to skip. The app downloads the server's opening burst and starts right after the clip. If the burst ends before the clip and 5 more seconds have arrived, it starts 5 seconds before the newest audio instead (Settings → Skip opening ads).
@@ -95,7 +101,7 @@ The web version lives in [`web/`](web) and is published at <https://www.shimshii
   - a headless Chrome opens the site, plays one station of each kind (Kan's HLS, then MP3 and AAC from each streaming company) and takes screenshots;
   - only then is the site published to GitHub Pages.
 
-  The run's Summary page shows what played, and the screenshots are attached to the run. Run it by hand with **Try every station** to check the whole list from GitHub's servers.
+  The run's Summary page shows what played, and the screenshots are attached to the run. Run it by hand with **Try every station** to check the whole list from GitHub's servers (about 15 minutes).
 - **It uses the app's station list.** The workflow copies `app/src/main/assets/catalog.json` into the site, so a station fix reaches the web within minutes.
   - The web plays only `https` addresses.
   - An `https` address that redirects to plain `http` plays only if the browser upgrades the redirect back to `https`. Current Chrome does, when the server has `https`; the local test, on plain `http`, never does. That's why Eco99 also has a direct `https` address.

@@ -1,9 +1,9 @@
 // Shared pieces of the UI: artwork, tiles, rows, shelves, settings rows, bottom sheets and swipes.
 import { createContext, createPortal, h } from '../../vendor/preact.js';
-import { useContext, useEffect, useRef } from '../../vendor/preact-hooks.js';
+import { useContext, useEffect, useRef, useState } from '../../vendor/preact-hooks.js';
 import htm from '../../vendor/htm.js';
 import { stationName, stationSubtitle } from '../catalog.js';
-import { monogramScale, monogramTextColor, useLogo } from '../logos.js';
+import { monogramScale, monogramTextColor, readyLogo, useLogo } from '../logos.js';
 import { warmUp } from '../player.js';
 import { toggleFavorite } from '../store.js';
 import { Icon } from './icons.js';
@@ -14,18 +14,48 @@ export const html = htm.bind(h);
 export const AppContext = createContext(null);
 export const useApp = () => useContext(AppContext);
 
+/**
+ * Becomes true once [ref]'s element comes near the screen. Shelves and lists draw every station,
+ * so a logo waits until its tile is about to be seen, as in the app.
+ */
+function useNearScreen(ref, initial) {
+  const [near, setNear] = useState(initial);
+  useEffect(() => {
+    if (near) return undefined;
+    const element = ref.current;
+    if (!element || typeof IntersectionObserver === 'undefined') {
+      setNear(true);
+      return undefined;
+    }
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          observer.disconnect();
+          setNear(true);
+        }
+      },
+      { rootMargin: '300px' },
+    );
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, [near]);
+  return near;
+}
+
 /** The station's artwork: its logo once loaded, otherwise its short name on its brand color. */
 export function Artwork({ station, size, corner = 0.28, class: className = '' }) {
   const { settings } = useApp();
-  const logo = useLogo(station, settings.logos);
+  const ref = useRef(null);
+  const near = useNearScreen(ref, Boolean(readyLogo(station)));
+  const logo = useLogo(station, settings.logos && near);
   const style = { '--art-corner': corner };
   if (size != null) style['--art-size'] = typeof size === 'number' ? `${size}px` : size;
   if (logo) {
-    return html`<span class=${`art${logo.raw ? ' art--raw' : ''} ${className}`} style=${style}>
+    return html`<span class=${`art${logo.raw ? ' art--raw' : ''} ${className}`} style=${style} ref=${ref}>
       <img src=${logo.src} alt="" draggable="false" decoding="async" referrerpolicy="no-referrer" />
     </span>`;
   }
-  return html`<span class=${`art ${className}`} style=${style}>
+  return html`<span class=${`art ${className}`} style=${style} ref=${ref}>
     <span
       class="art__mono"
       dir="auto"

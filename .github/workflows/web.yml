@@ -34,7 +34,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    # Trying every station takes about half an hour.
+    timeout-minutes: ${{ inputs.all-stations && 60 || 20 }}
     steps:
       - name: Check out the code
         uses: actions/checkout@v4
