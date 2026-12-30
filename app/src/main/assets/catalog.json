@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 2026123001,
+  "catalogVersion": 2026123002,
   "collections": [
     { "id": "kan", "nameHe": "כאן", "nameEn": "Kan", "order": 10 },
     { "id": "idf", "nameHe": "גלי צה״ל", "nameEn": "Galei Tzahal", "order": 20 },
@@ -1291,7 +1291,6 @@
       "network": "digital", "collections": ["music"], "rank": 765,
       "aliases": ["מאניה", "radio mania", "oldies"],
       "website": "https://www.radio-mania.co.il/",
-      "logo": "https://www.radio-mania.co.il/wp-content/uploads/2020/05/%D7%9C%D7%95%D7%92%D7%95-%D7%A8%D7%93%D7%99%D7%95-%D7%9E%D7%A0%D7%99%D7%94.png",
       "streams": [
         { "url": "https://cast.ereznet.co.il/radio/8030/radio.mp3", "format": "mp3", "bitrate": 128 }
       ]
@@ -1400,17 +1399,8 @@
       ]
     },
     {
-      "id": "radio-fix", "nameHe": "רדיו פיקס 2525", "nameEn": "Radio Fix 2525", "shortName": "פיקס", "color": "#5986C0",
-      "network": "digital", "collections": ["music"], "rank": 825,
-      "aliases": ["פיקס", "radio fix"],
-      "website": "https://radiofix2525.co.il/",
-      "streams": [
-        { "url": "https://stream3.rcast.net/72648", "format": "mp3", "bitrate": 96 }
-      ]
-    },
-    {
       "id": "metsiot-ivrit", "nameHe": "מציאות – נוסטלגיה עברית", "nameEn": "Metsiot Hebrew Oldies", "shortName": "מציאות", "color": "#AA5C40",
-      "network": "digital", "collections": ["music"], "rank": 830,
+      "network": "digital", "collections": ["music"], "rank": 825,
       "aliases": ["מציאות", "נוסטלגיה עברית", "metsiot"],
       "website": "https://metsiot.com/",
       "logo": "https://metsiot.com/wp-content/uploads/2020/11/cropped-%D7%9C%D7%95%D7%92%D7%95-%D7%A8%D7%93%D7%99%D7%95-%D7%9E%D7%A6%D7%99%D7%90%D7%95%D7%AA-1-300x300.png",
@@ -1420,7 +1410,7 @@
     },
     {
       "id": "metsiot-loazit", "nameHe": "מציאות – נוסטלגיה לועזית", "nameEn": "Metsiot Oldies", "shortName": "Oldies", "color": "#AA5C40",
-      "network": "digital", "collections": ["music"], "rank": 835,
+      "network": "digital", "collections": ["music"], "rank": 830,
       "aliases": ["מציאות", "נוסטלגיה לועזית", "oldies", "metsiot"],
       "website": "https://metsiot.com/en/english/",
       "logo": "https://metsiot.com/wp-content/uploads/2020/11/cropped-%D7%9C%D7%95%D7%92%D7%95-%D7%A8%D7%93%D7%99%D7%95-%D7%9E%D7%A6%D7%99%D7%90%D7%95%D7%AA-1-300x300.png",
@@ -1430,7 +1420,7 @@
     },
     {
       "id": "har-hacarmel", "nameHe": "רדיו הר הכרמל", "nameEn": "Radio Har HaCarmel", "shortName": "הר הכרמל", "color": "#DE8F3A",
-      "network": "digital", "collections": ["music"], "rank": 840,
+      "network": "digital", "collections": ["music"], "rank": 835,
       "aliases": ["הר הכרמל", "har carmel"],
       "streams": [
         { "url": "https://15113.live.streamtheworld.com/SAM04AAC608_SC", "format": "mp3", "bitrate": 64 }
@@ -1438,7 +1428,7 @@
     },
     {
       "id": "radio-g18", "nameHe": "רדיו G18", "nameEn": "Radio G18", "shortName": "G18", "color": "#B72637",
-      "network": "digital", "collections": ["languages", "music"], "rank": 845,
+      "network": "digital", "collections": ["languages", "music"], "rank": 840,
       "aliases": ["גאורגית", "גרוזינית", "georgian", "g18"],
       "website": "https://www.ge18isnews.com/",
       "streams": [
@@ -1447,7 +1437,7 @@
     },
     {
       "id": "bb-vostok", "nameHe": "רדיו ב.ב. ווסטוק", "nameEn": "Radio B.B. Vostok", "shortName": "ווסטוק", "color": "#2B70C5",
-      "network": "digital", "collections": ["languages"], "rank": 850,
+      "network": "digital", "collections": ["languages"], "rank": 845,
       "aliases": ["בוכרית", "בוכרי", "bukharian", "vostok"],
       "website": "https://55radio.com/",
       "logo": "https://55radio.com/apple-icon.png?apple-icon.0vep_6y7ahf48.png",
